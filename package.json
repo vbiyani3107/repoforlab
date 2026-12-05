@@ -1,0 +1,17 @@
+{
+  "name": "repoforlab-fluent-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A starter ServiceNow Fluent app built with the ServiceNow SDK.",
+  "scripts": {
+    "build": "now-sdk build",
+    "deploy": "now-sdk install",
+    "transform": "now-sdk transform",
+    "types": "now-sdk dependencies"
+  },
+  "devDependencies": {
+    "@servicenow/glide": "27.0.5",
+    "@servicenow/sdk": "4.12.0",
+    "typescript": "5.8.2"
+  }
+}
